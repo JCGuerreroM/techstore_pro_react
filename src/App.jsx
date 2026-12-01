@@ -1,5 +1,86 @@
 import Navbar from './Navbar.jsx';
 import Footer from './Footer.jsx';
+import ProductCard from './ProductCard.jsx';
+
+const productos = [
+  {
+    nombre: "Mouse gamer",
+    descripcion: "mouse caro, conexion de piedra, feo",
+    precio: "99,900",
+    imagen: "https://placehold.co/300x200",
+    stock: 14
+  },
+  {
+    nombre: "Teclado mecánico silencioso",
+    descripcion: "suena como máquina de escribir de 1920, teclas duras, sin la letra E",
+    precio: "145,000",
+    imagen: "https://placehold.co/300x200",
+    stock: 12
+  },
+  {
+    nombre: "Monitor 4K curvo",
+    descripcion: "resolución de calculadora, brillo que quema retinas, base de cartón",
+    precio: "890,000",
+    imagen: "https://placehold.co/300x200",
+    stock: 11
+  },
+  {
+    nombre: "Silla ergonómica pro",
+    descripcion: "garantiza dolor de espalda en 5 minutos, rechina al respirar, color dudoso",
+    precio: "420,500",
+    imagen: "https://placehold.co/300x200",
+    stock: 15
+  },
+  {
+    nombre: "Audífonos inalámbricos",
+    descripcion: "batería de 3 minutos, solo funciona el lado izquierdo, plástico barato",
+    precio: "65,000",
+    imagen: "https://placehold.co/300x200",
+    stock: 34
+  },
+  {
+    nombre: "Webcam Full HD",
+    descripcion: "calidad de cámara de seguridad de banco, desenfoque permanente, sin micrófono",
+    precio: "110,000",
+    imagen: "https://placehold.co/300x200",
+    stock: 78
+  },
+  {
+    nombre: "Alfombrilla RGB XXL",
+    descripcion: "luces que encandilan, bordes que raspan, olor a neumático nuevo",
+    precio: "55,900",
+    imagen: "https://placehold.co/300x200",
+    stock: 53
+  },
+  {
+    nombre: "Micrófono condensador estudio",
+    descripcion: "capta hasta los pensamientos del vecino, cero filtro, cable de 10 centímetros",
+    precio: "230,000",
+    imagen: "https://placehold.co/300x200",
+    stock: 23
+  },
+  {
+    nombre: "Laptop ultra delgada",
+    descripcion: "se calienta al abrir el bloc de notas, ventilador tipo turbina de avión",
+    precio: "2,150,000",
+    imagen: "https://placehold.co/300x200",
+    stock: 25
+  },
+  {
+    nombre: "Cargador carga rápida",
+    descripcion: "carga 1% por hora, calienta lo suficiente para freír un huevo, gigante",
+    precio: "49,900",
+    imagen: "https://placehold.co/300x200",
+    stock: 64
+  },
+  {
+    nombre: "Memoria USB 1TB",
+    descripcion: "capacidad real de 4MB, velocidad de transferencia de disquete, tapa perdida",
+    precio: "75,000",
+    imagen: "https://placehold.co/300x200",
+    stock: 15
+  }
+]
 
 function App() {
   return (
@@ -7,6 +88,11 @@ function App() {
       <Navbar />
 
       <section className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        {productos.map((p) => (
+          <ProductCard key={p.nombre} nombre={p.nombre} descripcion={p.descripcion} precio={p.precio} imagen={p.imagen} stock={p.stock} />
+        ))}
+        
+        {/*
         <div className="flex flex-col gap-2 p-4 rounded-xl shadow-md bg-white transition-all duration-300 ease-in-out hover:scale-105 ">
           <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXl9J1aETYr_pK771iPcVSTVBYaOJC8ZBVK4mth1CEhA&s=10" className="rounded-lg"/>
           <h3 className="font-bold text-lg">Mouse Inalambrico</h3>
@@ -61,7 +147,8 @@ function App() {
           <h3 className="font-bold text-lg">Ram</h3>
           <p className="text-texto-dim text-sm">Ram 64gb Dr5 5600Mts</p>
           <p className="text-verde font-extrabold animate-pulse">$599.900</p>
-        </div>
+        </div> */}
+        
       </section>
 
       <Footer/>
